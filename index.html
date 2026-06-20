@@ -11,154 +11,133 @@
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
   :root {
-    --bg: #0f0f0f;
-    --bg2: #1a1a1a;
-    --bg3: #222;
-    --border: rgba(255,255,255,0.08);
-    --border2: rgba(255,255,255,0.14);
-    --text: #f0f0f0;
-    --text2: #999;
-    --text3: #666;
-    --accent: #c8a96e;
-    --accent-bg: rgba(200,169,110,0.12);
-    --radius: 14px;
+    --bg:        #1a2420;
+    --bg2:       #213029;
+    --bg3:       #2a3d35;
+    --border:    rgba(179,221,184,0.12);
+    --border2:   rgba(179,221,184,0.22);
+    --text:      #f0ede6;
+    --text2:     #b3ddb8;
+    --text3:     #77ac93;
+    --accent:    #d4956a;
+    --accent-bg: rgba(212,149,106,0.13);
+    --green-light: #cfe8d7;
+    --green-mid:   #77ac93;
+    --green-deep:  #3d7a62;
+    --radius:    14px;
     --radius-sm: 8px;
   }
 
   body {
-    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif;
     background: var(--bg);
     color: var(--text);
     min-height: 100vh;
-    padding-bottom: env(safe-area-inset-bottom, 20px);
+    padding-bottom: env(safe-area-inset-bottom, 24px);
   }
 
   .safe-top { height: env(safe-area-inset-top, 44px); background: var(--bg); }
 
   .header {
-    padding: 12px 20px 10px;
+    padding: 10px 20px 10px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     position: sticky;
     top: 0;
-    background: rgba(15,15,15,0.92);
+    background: rgba(26,36,32,0.94);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     z-index: 10;
     border-bottom: 0.5px solid var(--border);
   }
+  .header-left { display: flex; align-items: center; gap: 9px; }
+  .header-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--green-deep);
+    flex-shrink: 0;
+  }
   .header-title {
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 13px; font-weight: 600;
     color: var(--text2);
-    letter-spacing: 0.06em;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
   }
   .header-date { font-size: 12px; color: var(--text3); }
 
   /* IMPULSE */
   .impulse-card {
-    margin: 16px 16px 8px;
+    margin: 14px 16px 8px;
     background: var(--bg2);
     border-radius: var(--radius);
     border: 0.5px solid var(--border);
     overflow: hidden;
   }
-  .impulse-top {
-    padding: 14px 16px 12px;
-    border-bottom: 0.5px solid var(--border);
-  }
+  .impulse-top { padding: 14px 16px 14px; border-bottom: 0.5px solid var(--border); }
   .impulse-eyebrow {
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 10px;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 11px;
   }
   .impulse-text {
-    font-size: 16px;
-    line-height: 1.6;
-    color: var(--text);
-    font-weight: 400;
-    min-height: 60px;
+    font-size: 16px; line-height: 1.65;
+    color: var(--text); font-weight: 400;
+    min-height: 64px;
   }
   .impulse-source {
-    margin-top: 10px;
-    font-size: 12px;
-    color: var(--text3);
-    font-style: italic;
+    margin-top: 10px; font-size: 12px;
+    color: var(--text3); font-style: italic;
   }
   .impulse-bottom {
     padding: 10px 16px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: flex; align-items: center; justify-content: space-between;
   }
   .impulse-tag {
-    font-size: 11px;
-    font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 20px;
-    background: var(--accent-bg);
-    color: var(--accent);
+    font-size: 11px; font-weight: 600;
+    padding: 3px 10px; border-radius: 20px;
+    background: var(--accent-bg); color: var(--accent);
   }
-  .refresh-btn {
-    background: none;
-    border: none;
-    color: var(--text3);
-    font-size: 13px;
-    font-family: inherit;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    padding: 4px 0;
+  .icon-btn {
+    background: none; border: none;
+    color: var(--text3); font-size: 13px;
+    font-family: inherit; cursor: pointer;
+    display: flex; align-items: center; gap: 5px; padding: 4px 0;
   }
-  .refresh-btn:active { opacity: 0.6; }
+  .icon-btn:active { opacity: 0.55; }
 
   /* FILTER */
-  .filter-wrap {
-    padding: 14px 16px 10px;
-  }
+  .filter-wrap { padding: 14px 16px 10px; }
   .filter-row {
-    display: flex;
-    gap: 7px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding-bottom: 2px;
+    display: flex; gap: 7px;
+    overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
   }
   .filter-row::-webkit-scrollbar { display: none; }
   .filter-btn {
-    flex-shrink: 0;
-    font-size: 13px;
-    padding: 6px 14px;
-    border-radius: 20px;
+    flex-shrink: 0; font-size: 13px;
+    padding: 6px 14px; border-radius: 20px;
     border: 0.5px solid var(--border2);
-    background: var(--bg2);
-    color: var(--text2);
-    cursor: pointer;
-    font-family: inherit;
-    transition: all 0.15s;
-    -webkit-appearance: none;
+    background: var(--bg2); color: var(--text2);
+    cursor: pointer; font-family: inherit;
+    transition: all 0.12s; -webkit-appearance: none;
   }
   .filter-btn.active {
-    background: var(--text);
-    color: var(--bg);
-    border-color: var(--text);
+    background: var(--green-deep);
+    color: #f0ede6;
+    border-color: var(--green-deep);
     font-weight: 600;
   }
 
-  /* FEED */
-  .section-label {
+  /* FEED HEADER */
+  .section-header {
     padding: 4px 16px 10px;
-    font-size: 11px;
-    font-weight: 600;
-    color: var(--text3);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    display: flex; align-items: center; justify-content: space-between;
   }
+  .section-label {
+    font-size: 11px; font-weight: 600;
+    color: var(--text3); letter-spacing: 0.1em; text-transform: uppercase;
+  }
+
+  /* FEED ITEMS */
   .feed-item {
     margin: 0 16px 10px;
     background: var(--bg2);
@@ -166,69 +145,61 @@
     border: 0.5px solid var(--border);
     padding: 14px 16px;
     cursor: pointer;
-    -webkit-user-select: none;
-    user-select: none;
-    transition: border-color 0.15s;
-    text-decoration: none;
-    display: block;
-    color: inherit;
+    -webkit-user-select: none; user-select: none;
+    text-decoration: none; display: block; color: inherit;
+    transition: border-color 0.12s;
   }
   .feed-item:active { border-color: var(--border2); background: var(--bg3); }
   .feed-meta {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    margin-bottom: 7px;
+    display: flex; align-items: center;
+    gap: 6px; margin-bottom: 7px;
   }
   .feed-source { font-size: 11px; font-weight: 600; color: var(--text2); }
   .feed-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--text3); }
   .feed-time { font-size: 11px; color: var(--text3); }
   .feed-title {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--text);
-    line-height: 1.4;
-    margin-bottom: 6px;
+    font-size: 15px; font-weight: 600;
+    color: var(--text); line-height: 1.4; margin-bottom: 6px;
   }
   .feed-desc {
-    font-size: 13px;
-    color: var(--text2);
-    line-height: 1.55;
+    font-size: 13px; color: var(--text2); line-height: 1.55;
     display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .feed-footer {
     margin-top: 9px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: flex; align-items: center; justify-content: space-between;
   }
   .feed-tag {
-    font-size: 11px;
-    padding: 3px 8px;
-    border-radius: 12px;
-    background: var(--bg3);
+    font-size: 11px; padding: 3px 8px; border-radius: 12px;
+    background: rgba(179,221,184,0.1);
     color: var(--text3);
     border: 0.5px solid var(--border);
   }
   .feed-arrow { font-size: 14px; color: var(--text3); }
 
   /* LOADING */
-  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
   .loading { animation: pulse 1.3s ease-in-out infinite; color: var(--text3); }
   @keyframes spin { to { transform: rotate(360deg); } }
   .spinner {
     display: inline-block; width: 13px; height: 13px;
     border: 1.5px solid var(--border2); border-top-color: var(--text2);
-    border-radius: 50%; animation: spin 0.7s linear infinite;
-    vertical-align: middle;
+    border-radius: 50%; animation: spin 0.7s linear infinite; vertical-align: middle;
   }
-  @keyframes fadeUp { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(5px)} to{opacity:1;transform:translateY(0)} }
   .fade-up { animation: fadeUp 0.3s ease; }
 
-  .spacer { height: 32px; }
+  .spacer { height: 36px; }
+
+  /* amber accent line on impulse */
+  .impulse-card::before {
+    content: '';
+    display: block;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent) 0%, transparent 100%);
+    opacity: 0.7;
+  }
 </style>
 </head>
 <body>
@@ -236,7 +207,10 @@
 <div class="safe-top"></div>
 
 <div class="header">
-  <span class="header-title">Wissensraum</span>
+  <div class="header-left">
+    <div class="header-dot"></div>
+    <span class="header-title">Wissensraum</span>
+  </div>
   <span class="header-date" id="today-date"></span>
 </div>
 
@@ -250,14 +224,14 @@
   </div>
   <div class="impulse-bottom">
     <span class="impulse-tag" id="impulse-tag">New Work</span>
-    <button class="refresh-btn" onclick="loadImpulse()" id="refresh-btn">
+    <button class="icon-btn" onclick="loadImpulse()" id="refresh-impulse-btn">
       ↻ neuer Impuls
     </button>
   </div>
 </div>
 
 <div class="filter-wrap">
-  <div class="filter-row" id="filter-row">
+  <div class="filter-row">
     <button class="filter-btn active" onclick="setFilter('alle', this)">Alle</button>
     <button class="filter-btn" onclick="setFilter('New Work', this)">New Work</button>
     <button class="filter-btn" onclick="setFilter('Agile', this)">Agile</button>
@@ -267,26 +241,42 @@
   </div>
 </div>
 
-<div class="section-label">Kuratiert für dich</div>
+<div class="section-header">
+  <span class="section-label">Kuratiert für dich</span>
+  <button class="icon-btn" onclick="shuffleFeed()" id="refresh-feed-btn">↻ neu mischen</button>
+</div>
+
 <div id="feed-container"></div>
 <div class="spacer"></div>
 
 <script>
 const FEED = [
-  { source:"Neue Narrative", time:"aktuell", title:"Warum psychologische Sicherheit keine Wohlfühlstrategie ist", desc:"Wenn Teams schweigen, liegt es selten an mangelndem Mut. Meistens fehlen die Bedingungen, unter denen Sprechen sicher genug erscheint.", tag:"New Work", url:"https://www.neue-narrative.de" },
-  { source:"The Dive Podcast", time:"neu", title:"Führung als Ermöglichung: Was New Leadership wirklich bedeutet", desc:"Christoph Magnussen und Michael Trautmann über den Unterschied zwischen Führung, die kontrolliert, und Führung, die Räume öffnet.", tag:"Leadership", url:"https://hello-agile.de/the-dive-podcast" },
-  { source:"Hello Agile", time:"diese Woche", title:"Retrospektiven, die wirklich etwas verändern", desc:"Die meisten Retros enden mit einer Liste. Wenige enden mit echtem Lernen. Was ist der Unterschied und wie entsteht er?", tag:"Agile", url:"https://www.hello-agile.de" },
-  { source:"Jule Jankowski", time:"letzte Woche", title:"Der Montagmorgen-Test: Funktioniert dein Konzept im Alltag?", desc:"Jede Methode klingt auf der Folie gut. Aber was passiert, wenn das Team am Montag wieder am Schreibtisch sitzt und der Druck beginnt?", tag:"New Work", url:"https://julej.de" },
-  { source:"Hello New", time:"diese Woche", title:"Co-Kreation oder doch nur gut verpackte Entscheidung von oben?", desc:"Echte Beteiligung verändert Ergebnisse und die Menschen, die sie mitgestalten. Schein-Beteiligung macht das Gegenteil.", tag:"Leadership", url:"https://www.hello-new.de" },
-  { source:"Design Thinking Blog", time:"letzte Woche", title:"Probleme verstehen, bevor man löst", desc:"Das älteste Prinzip guten Designs wird am häufigsten übersprungen. Warum Problemdefinition alles verändert.", tag:"Design", url:"https://hpi-academy.de/design-thinking" },
-  { source:"MIT Technology Review", time:"neu", title:"KI als Denkpartner, nicht als Antwortmaschine", desc:"Wie verändert sich Lernen, wenn eine KI jederzeit antwortet? Und was geht verloren, wenn wir aufhören, selbst in der Unsicherheit zu sitzen?", tag:"AI", url:"https://www.technologyreview.com" },
-  { source:"Michael Trautmann", time:"diese Woche", title:"Purpose ist keine Folie, sondern eine gelebte Entscheidung", desc:"Warum Purpose-Statements in Unternehmen so oft leer klingen, und was es bräuchte, damit Sinn wirklich erfahrbar wird.", tag:"Leadership", url:"https://www.hello-new.de" },
-  { source:"Neue Narrative", time:"diese Woche", title:"Vertrauen vor Kontrolle: eine Frage der Haltung", desc:"Kontrolle fühlt sich sicher an. Für die, die kontrollieren. Für alle anderen entsteht etwas anderes.", tag:"New Work", url:"https://www.neue-narrative.de" },
-  { source:"Hello Design", time:"letzte Woche", title:"Facilitation als Designaufgabe", desc:"Wer einen Workshop gut facilitiert, entwirft einen Erfahrungsraum. Was Facilitator:innen von Produktdesigner:innen lernen können.", tag:"Design", url:"https://www.hello-agile.de" },
-  { source:"Christoph Magnussen", time:"aktuell", title:"Warum die meisten Meetings Zeitverschwendung sind", desc:"Nicht wegen der Themen. Sondern wegen der fehlenden Klarheit darüber, warum Menschen überhaupt zusammenkommen.", tag:"Agile", url:"https://www.hello-agile.de" },
+  { source:"Neue Narrative", time:"aktuell", title:"Warum psychologische Sicherheit keine Wohlfühlstrategie ist", desc:"Wenn Teams schweigen, liegt es selten an mangelndem Mut. Meistens fehlen die Bedingungen, unter denen Sprechen sicher genug erscheint.", tag:"New Work", url:"https://www.neuenarrative.de/magazin" },
+  { source:"Neue Narrative", time:"aktuell", title:"Selbstorganisation: Wie sie entsteht und was sie braucht", desc:"Selbstorganisation fördert Agilität und Eigenverantwortung. Aber sie entsteht nicht durch Beschluss, sondern durch Bedingungen.", tag:"New Work", url:"https://www.neuenarrative.de/magazin" },
+  { source:"On the Way to New Work", time:"neu", title:"Führung als Ermöglichung: Was New Leadership wirklich bedeutet", desc:"Christoph Magnussen und Michael Trautmann über den Unterschied zwischen Führung, die kontrolliert, und Führung, die Räume öffnet.", tag:"Leadership", url:"https://www.onthewaytonewwork.com" },
+  { source:"On the Way to New Work", time:"diese Woche", title:"Warum New Work gescheitert ist und was jetzt zählt", desc:"Mehr Freiheit, mehr Selbstverantwortung, mehr Sinn. Was ist aus der Vision geworden? Christoph Magnussen zieht Bilanz und zeigt, was moderne Führung braucht.", tag:"Leadership", url:"https://www.onthewaytonewwork.com" },
+  { source:"Jule Jankowski", time:"letzte Woche", title:"Der Montagmorgen-Test: Funktioniert dein Konzept im Alltag?", desc:"Jede Methode klingt auf der Folie gut. Aber was passiert, wenn das Team am Montag wieder am Schreibtisch sitzt?", tag:"New Work", url:"https://www.brandeins.de/themen/gute-arbeit" },
+  { source:"Jule Jankowski", time:"diese Woche", title:"Was bleibt, wenn die Methode geht?", desc:"Methoden kommen und gehen. Was trägt, ist die Haltung dahinter. Ein Nachdenken über das, was wirklich wirkt.", tag:"New Work", url:"https://www.brandeins.de/themen/gute-arbeit" },
+  { source:"HPI Academy", time:"letzte Woche", title:"Probleme verstehen, bevor man löst", desc:"Das älteste Prinzip guten Designs wird am häufigsten übersprungen. Warum Problemdefinition alles verändert.", tag:"Design", url:"https://hpi-academy.de/design-thinking/was-ist-design-thinking/" },
+  { source:"MIT Technology Review", time:"neu", title:"KI als Denkpartner, nicht als Antwortmaschine", desc:"Wie verändert sich Lernen, wenn eine KI jederzeit antwortet? Und was geht verloren, wenn wir aufhören, selbst in der Unsicherheit zu sitzen?", tag:"AI", url:"https://www.technologyreview.com/topic/artificial-intelligence/" },
+  { source:"Neue Narrative", time:"diese Woche", title:"Vertrauen vor Kontrolle: eine Frage der Haltung", desc:"Kontrolle fühlt sich sicher an. Für die, die kontrollieren. Für alle anderen entsteht etwas anderes.", tag:"New Work", url:"https://www.neuenarrative.de/magazin" },
+  { source:"Neue Narrative", time:"aktuell", title:"Gefühle gehören zur Arbeit", desc:"Wie Verletzlichkeit unseren Arbeitsplatz zu einem besseren Ort macht. Und warum das keine Schwäche ist.", tag:"New Work", url:"https://www.neuenarrative.de/magazin" },
+  { source:"brand eins", time:"letzte Woche", title:"Facilitation als Designaufgabe", desc:"Wer einen Workshop gut facilitiert, entwirft einen Erfahrungsraum. Was Facilitator:innen von Produktdesigner:innen lernen können.", tag:"Design", url:"https://www.brandeins.de" },
+  { source:"On the Way to New Work", time:"aktuell", title:"Warum die meisten Meetings Zeitverschwendung sind", desc:"Nicht wegen der Themen. Sondern wegen der fehlenden Klarheit darüber, warum Menschen überhaupt zusammenkommen.", tag:"Agile", url:"https://www.onthewaytonewwork.com" },
+  { source:"Agile Transformation Toolbox", time:"neu", title:"Retrospektiven, die wirklich etwas verändern", desc:"Die meisten Retros enden mit einer Liste. Wenige enden mit echtem Lernen. Was ist der Unterschied und wie entsteht er?", tag:"Agile", url:"https://open.spotify.com/show/0rLk3G1FccUXZCGcJp4OI2" },
+  { source:"Neue Narrative", time:"aktuell", title:"Co-Kreation oder doch nur gut verpackte Entscheidung von oben?", desc:"Echte Beteiligung verändert Ergebnisse und die Menschen, die sie mitgestalten. Schein-Beteiligung macht das Gegenteil.", tag:"Leadership", url:"https://www.neuenarrative.de/magazin" },
 ];
 
 let activeFilter = 'alle';
+let displayedFeed = [...FEED];
+
+function shuffle(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
 
 function setFilter(tag, btn) {
   activeFilter = tag;
@@ -295,11 +285,18 @@ function setFilter(tag, btn) {
   renderFeed();
 }
 
+function shuffleFeed() {
+  displayedFeed = shuffle([...FEED]);
+  renderFeed();
+}
+
 function renderFeed() {
   const container = document.getElementById('feed-container');
-  const items = activeFilter === 'alle' ? FEED : FEED.filter(i => i.tag === activeFilter);
-  container.innerHTML = items.map(item => `
-    <a class="feed-item fade-up" href="${item.url}" target="_blank" rel="noopener">
+  const items = activeFilter === 'alle'
+    ? displayedFeed
+    : displayedFeed.filter(i => i.tag === activeFilter);
+  container.innerHTML = items.map((item, idx) => `
+    <div class="feed-item fade-up" onclick="openURL('${item.url}')">
       <div class="feed-meta">
         <span class="feed-source">${item.source}</span>
         <span class="feed-dot"></span>
@@ -311,42 +308,44 @@ function renderFeed() {
         <span class="feed-tag">${item.tag}</span>
         <span class="feed-arrow">→</span>
       </div>
-    </a>
+    </div>
   `).join('');
 }
 
 const IMPULSES = [
   { tag:"New Work", q:"Psychologische Sicherheit in Teams" },
   { tag:"Leadership", q:"Vertrauen als Grundlage von Führung" },
-  { tag:"Agile", q:"Iteratives Denken und Lernen" },
+  { tag:"Agile", q:"Iteratives Denken und Lernen in Organisationen" },
   { tag:"New Work", q:"Haltung vor Methode in der Organisationsentwicklung" },
-  { tag:"Design", q:"nutzerzentriertes Denken und Problemverständnis" },
+  { tag:"Design", q:"nutzerzentriertes Denken und echtes Problemverständnis" },
   { tag:"AI", q:"KI und menschliches Lernen im Arbeitskontext" },
-  { tag:"Leadership", q:"Co-Kreation und echte Beteiligung" },
-  { tag:"New Work", q:"psychologische Sicherheit und das Recht zu schweigen" },
-  { tag:"Agile", q:"Retrospektiven und echtes Lernen" },
+  { tag:"Leadership", q:"Co-Kreation und echte Beteiligung in Teams" },
+  { tag:"New Work", q:"das Recht zu schweigen und was es über Sicherheit verrät" },
+  { tag:"Agile", q:"Retrospektiven und echtes Lernen statt Ritual" },
+  { tag:"Leadership", q:"Führung als Ermöglichung statt Kontrolle" },
+];
+
+const FALLBACKS = [
+  { text:"Wer Verantwortung ermöglicht statt sie zu fordern, verändert nicht nur was jemand tut. Er verändert, wer jemand in dieser Arbeit sein kann.", source:"Aus der New-Work-Praxis" },
+  { text:"Psychologische Sicherheit ist kein Wohlfühlprogramm. Sie ist die strukturelle Voraussetzung dafür, dass Organisationen überhaupt lernen können.", source:"nach Amy Edmondson" },
+  { text:"Methoden sind Werkzeuge. Was Organisationen meist wirklich brauchen, ist keine bessere Methode. Sondern die Bedingungen, unter denen Menschen sie sinnvoll anwenden können.", source:"Haltung vor Methode" },
+  { text:"Iteratives Arbeiten bedeutet nicht, planlos zu sein. Es bedeutet, nah genug an der Realität zu bleiben, um rechtzeitig zu merken, wenn sich etwas verändert.", source:"Aus agiler Praxis" },
+  { text:"Vertrauen entsteht nicht durch Entscheidung. Es entsteht durch wiederholte Erfahrung, dass etwas hält. Das braucht Zeit und Konsequenz.", source:"Aus der Führungspraxis" },
 ];
 
 async function loadImpulse() {
-  const btn = document.getElementById('refresh-btn');
+  const btn = document.getElementById('refresh-impulse-btn');
   const textEl = document.getElementById('impulse-text');
   const sourceEl = document.getElementById('impulse-source');
   const tagEl = document.getElementById('impulse-tag');
 
-  btn.innerHTML = '<span class="spinner"></span> lädt...';
+  btn.innerHTML = '<span class="spinner"></span>';
   btn.disabled = true;
   textEl.innerHTML = '<span class="loading">Impuls wird geladen...</span>';
   sourceEl.textContent = '';
 
   const pick = IMPULSES[Math.floor(Math.random() * IMPULSES.length)];
   tagEl.textContent = pick.tag;
-
-  const FALLBACKS = [
-    { text:"Wer Verantwortung ermöglicht statt sie zu fordern, verändert nicht nur was jemand tut. Er verändert, wer jemand in dieser Arbeit sein kann.", source:"Aus der New-Work-Praxis" },
-    { text:"Psychologische Sicherheit ist kein Wohlfühlprogramm. Sie ist die strukturelle Voraussetzung dafür, dass Organisationen überhaupt lernen können.", source:"nach Amy Edmondson" },
-    { text:"Methoden sind Werkzeuge. Was Organisationen meist wirklich brauchen, ist keine bessere Methode. Sondern die Bedingungen, unter denen Menschen sie sinnvoll anwenden können.", source:"Haltung vor Methode" },
-    { text:"Iteratives Arbeiten bedeutet nicht, planlos zu sein. Es bedeutet, nah genug an der Realität zu bleiben, um rechtzeitig zu merken, wenn sich etwas verändert.", source:"Aus agiler Praxis" },
-  ];
 
   try {
     const res = await fetch("https://api.anthropic.com/v1/messages", {
@@ -361,13 +360,13 @@ async function loadImpulse() {
 
 Regeln:
 - 2 bis 4 Sätze
-- kein Bullet-Point, keine Liste
+- kein Bullet-Point, keine Liste, kein Gedankenstrich
 - als Beobachtung, Frage oder Gedanke formuliert
 - direkt, ohne Floskeln
 - auf Deutsch
-- kein Anführungszeichen um den gesamten Text
+- kein Anführungszeichen um den Gesamttext
 - Stil: klar, menschlich, mit Haltung, inspiriert von Neue Narrative
-- auf einer neuen Zeile am Ende: "QUELLE: " gefolgt von einer kurzen Herkunft oder einem Namen (z.B. "nach Amy Edmondson" oder "Aus der Praxis")
+- am Ende auf einer neuen Zeile: "QUELLE: " gefolgt von einem Namen oder einer Herkunft (z.B. "nach Amy Edmondson" oder "Aus der Praxis")
 
 Antworte NUR mit dem Impuls und der Quellenzeile. Kein Titel, kein Präambel.`
         }]
@@ -381,7 +380,7 @@ Antworte NUR mit dem Impuls und der Quellenzeile. Kein Titel, kein Präambel.`
     const source = sourceMatch ? sourceMatch[1].trim() : '';
     const impulseText = raw.replace(/QUELLE:.*$/im, '').trim();
 
-    textEl.innerHTML = impulseText;
+    textEl.textContent = impulseText;
     sourceEl.textContent = source ? '— ' + source : '';
     textEl.classList.remove('fade-up');
     void textEl.offsetWidth;
@@ -396,10 +395,17 @@ Antworte NUR mit dem Impuls und der Quellenzeile. Kein Titel, kein Präambel.`
   btn.disabled = false;
 }
 
+// iOS PWA link fix: window.location works in standalone mode, target="_blank" does not
+function openURL(url) {
+  window.location.href = url;
+}
+
 // Init
 const now = new Date();
 document.getElementById('today-date').textContent =
   now.toLocaleDateString('de-DE', { weekday:'short', day:'numeric', month:'long' });
+
+displayedFeed = shuffle([...FEED]);
 renderFeed();
 loadImpulse();
 </script>
