@@ -23,7 +23,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif
 .header-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green-deep); }
 .header-title { font-size: 13px; font-weight: 600; color: var(--text2); letter-spacing: 0.07em; text-transform: uppercase; }
 .header-date { font-size: 12px; color: var(--text3); }
-
 .impulse-card { margin: 14px 16px 8px; background: var(--bg2); border-radius: var(--radius); border: 0.5px solid var(--border); overflow: hidden; }
 .impulse-card::before { content: ''; display: block; height: 2px; background: linear-gradient(90deg, var(--accent) 0%, transparent 100%); opacity: 0.7; }
 .impulse-top { padding: 14px 16px; border-bottom: 0.5px solid var(--border); }
@@ -34,33 +33,28 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif
 .impulse-tag { font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 20px; background: var(--accent-bg); color: var(--accent); }
 .icon-btn { background: none; border: none; color: var(--text3); font-size: 13px; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 5px; padding: 4px 0; }
 .icon-btn:active { opacity: 0.55; }
-
 .filter-wrap { padding: 14px 16px 10px; }
 .filter-row { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
 .filter-row::-webkit-scrollbar { display: none; }
 .filter-btn { flex-shrink: 0; font-size: 13px; padding: 6px 14px; border-radius: 20px; border: 0.5px solid var(--border2); background: var(--bg2); color: var(--text2); cursor: pointer; font-family: inherit; -webkit-appearance: none; }
 .filter-btn.active { background: var(--green-deep); color: #f0ede6; border-color: var(--green-deep); font-weight: 600; }
-
-.section-header { padding: 4px 16px 10px; display: flex; align-items: center; justify-content: space-between; }
+.section-header { padding: 4px 16px 6px; display: flex; align-items: center; justify-content: space-between; }
 .section-label { font-size: 11px; font-weight: 600; color: var(--text3); letter-spacing: 0.1em; text-transform: uppercase; }
-
-.feed-item { margin: 0 16px 10px; background: var(--bg2); border-radius: var(--radius); border: 0.5px solid var(--border); padding: 14px 16px; cursor: pointer; display: block; }
+.load-status { padding: 0 16px 10px; font-size: 11px; color: var(--text3); }
+.feed-item { margin: 0 16px 10px; background: var(--bg2); border-radius: var(--radius); border: 0.5px solid var(--border); padding: 14px 16px; cursor: pointer; }
 .feed-item:active { background: var(--bg3); border-color: var(--border2); }
 .feed-meta { display: flex; align-items: center; gap: 6px; margin-bottom: 7px; flex-wrap: wrap; }
 .feed-source { font-size: 11px; font-weight: 600; color: var(--text2); }
 .feed-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--text3); flex-shrink: 0; }
 .feed-time { font-size: 11px; color: var(--text3); }
-.feed-lang { font-size: 10px; padding: 1px 5px; border-radius: 4px; background: rgba(119,172,147,0.15); color: var(--text3); border: 0.5px solid var(--border); margin-left: 2px; }
+.feed-lang { font-size: 10px; padding: 1px 5px; border-radius: 4px; background: rgba(119,172,147,0.15); color: var(--text3); border: 0.5px solid var(--border); }
 .feed-title { font-size: 15px; font-weight: 600; color: var(--text); line-height: 1.4; margin-bottom: 6px; }
 .feed-desc { font-size: 13px; color: var(--text2); line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .feed-footer { margin-top: 9px; display: flex; align-items: center; justify-content: space-between; }
 .feed-tag { font-size: 11px; padding: 3px 8px; border-radius: 12px; background: rgba(179,221,184,0.1); color: var(--text3); border: 0.5px solid var(--border); }
 .feed-arrow { font-size: 14px; color: var(--text3); }
-
-.feed-empty { margin: 20px 16px; text-align: center; color: var(--text3); font-size: 14px; line-height: 1.6; padding: 24px; background: var(--bg2); border-radius: var(--radius); border: 0.5px solid var(--border); }
+.feed-empty { margin: 12px 16px; text-align: center; color: var(--text3); font-size: 14px; line-height: 1.7; padding: 28px 20px; background: var(--bg2); border-radius: var(--radius); border: 0.5px solid var(--border); }
 .feed-loading { margin: 30px 16px; text-align: center; color: var(--text3); font-size: 13px; }
-.load-status { padding: 0 16px 8px; font-size: 11px; color: var(--text3); }
-
 @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
 .loading { animation: pulse 1.3s ease-in-out infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
@@ -113,27 +107,27 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif
 
 <script>
 const RSS_FEEDS = [
-  // Deutsch
-  { q: 'New Work Führung Zusammenarbeit', tag: 'New Work', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  { q: 'psychologische Sicherheit Vertrauen Teams', tag: 'New Work', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  { q: 'Neue Narrative New Work', tag: 'New Work', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  { q: 'Agile Retrospektive Scrum Transformation', tag: 'Agile', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  { q: 'New Leadership Organisationsentwicklung', tag: 'Leadership', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  { q: 'Design Thinking Facilitation Workshop', tag: 'Design', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  { q: 'Künstliche Intelligenz Arbeit Lernen Zukunft', tag: 'AI', lang: 'DE', hl:'de', gl:'DE', ceid:'DE:de' },
-  // Englisch
-  { q: 'psychological safety teams workplace', tag: 'New Work', lang: 'EN', hl:'en', gl:'US', ceid:'US:en' },
-  { q: 'new work future of work collaboration', tag: 'New Work', lang: 'EN', hl:'en', gl:'US', ceid:'US:en' },
-  { q: 'agile leadership organization development', tag: 'Leadership', lang: 'EN', hl:'en', gl:'US', ceid:'US:en' },
-  { q: 'Amy Edmondson psychological safety', tag: 'New Work', lang: 'EN', hl:'en', gl:'US', ceid:'US:en' },
-  { q: 'AI artificial intelligence work learning', tag: 'AI', lang: 'EN', hl:'en', gl:'US', ceid:'US:en' },
-  { q: 'design thinking facilitation human centered', tag: 'Design', lang: 'EN', hl:'en', gl:'US', ceid:'US:en' },
+  { url:'https://news.google.com/rss/search?q=New+Work+F%C3%BChrung+Zusammenarbeit&hl=de&gl=DE&ceid=DE:de', tag:'New Work', lang:'DE' },
+  { url:'https://news.google.com/rss/search?q=psychologische+Sicherheit+Vertrauen+Teams&hl=de&gl=DE&ceid=DE:de', tag:'New Work', lang:'DE' },
+  { url:'https://news.google.com/rss/search?q=Agile+Retrospektive+Scrum&hl=de&gl=DE&ceid=DE:de', tag:'Agile', lang:'DE' },
+  { url:'https://news.google.com/rss/search?q=New+Leadership+Organisationsentwicklung&hl=de&gl=DE&ceid=DE:de', tag:'Leadership', lang:'DE' },
+  { url:'https://news.google.com/rss/search?q=Design+Thinking+Facilitation&hl=de&gl=DE&ceid=DE:de', tag:'Design', lang:'DE' },
+  { url:'https://news.google.com/rss/search?q=K%C3%BCnstliche+Intelligenz+Arbeit+Lernen&hl=de&gl=DE&ceid=DE:de', tag:'AI', lang:'DE' },
+  { url:'https://news.google.com/rss/search?q=psychological+safety+workplace+teams&hl=en&gl=US&ceid=US:en', tag:'New Work', lang:'EN' },
+  { url:'https://news.google.com/rss/search?q=future+of+work+new+work+collaboration&hl=en&gl=US&ceid=US:en', tag:'New Work', lang:'EN' },
+  { url:'https://news.google.com/rss/search?q=agile+leadership+organization+development&hl=en&gl=US&ceid=US:en', tag:'Leadership', lang:'EN' },
+  { url:'https://news.google.com/rss/search?q=Amy+Edmondson+psychological+safety&hl=en&gl=US&ceid=US:en', tag:'New Work', lang:'EN' },
+  { url:'https://news.google.com/rss/search?q=artificial+intelligence+work+learning+future&hl=en&gl=US&ceid=US:en', tag:'AI', lang:'EN' },
+  { url:'https://news.google.com/rss/search?q=design+thinking+facilitation+human+centered&hl=en&gl=US&ceid=US:en', tag:'Design', lang:'EN' },
 ];
+
+const RSS2JSON = 'https://api.rss2json.com/v1/api.json?rss_url=';
 
 let allArticles = [];
 let activeFilter = 'alle';
 
 function timeAgo(dateStr) {
+  if (!dateStr) return '';
   const d = new Date(dateStr);
   if (isNaN(d)) return '';
   const diff = (Date.now() - d) / 1000;
@@ -148,53 +142,39 @@ function stripHtml(html) {
 }
 
 async function fetchFeed(feed) {
-  const feedUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(feed.q)}&hl=${feed.hl}&gl=${feed.gl}&ceid=${feed.ceid}`;
-  const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(feedUrl)}`;
+  const apiUrl = RSS2JSON + encodeURIComponent(feed.url) + '&count=4';
   try {
-    const res = await fetch(proxyUrl, { signal: AbortSignal.timeout(10000) });
+    const res = await fetch(apiUrl, { signal: AbortSignal.timeout(12000) });
     if (!res.ok) return [];
     const data = await res.json();
-    if (!data.contents) return [];
-    const parser = new DOMParser();
-    const xml = parser.parseFromString(data.contents, 'text/xml');
-    const items = xml.querySelectorAll('item');
-    const results = [];
-    items.forEach((item, i) => {
-      if (i >= 3) return;
-      const title = stripHtml(item.querySelector('title')?.textContent || '');
-      const link = item.querySelector('link')?.textContent?.trim() || item.querySelector('guid')?.textContent?.trim() || '';
-      const desc = stripHtml(item.querySelector('description')?.textContent || '').slice(0, 180);
-      const pubDate = item.querySelector('pubDate')?.textContent || '';
-      const source = item.querySelector('source')?.textContent?.trim() || (feed.lang === 'DE' ? 'Google News DE' : 'Google News EN');
-      if (title && link && !link.includes('google.com/rss')) {
-        results.push({
-          title, url: link, desc, source,
-          time: timeAgo(pubDate),
-          tag: feed.tag,
-          lang: feed.lang,
-          pubDate: new Date(pubDate)
-        });
-      }
-    });
-    return results;
+    if (data.status !== 'ok' || !data.items) return [];
+    return data.items.slice(0, 4).map(item => ({
+      title: stripHtml(item.title || ''),
+      url: item.link || item.guid || '',
+      desc: stripHtml(item.description || '').slice(0, 180),
+      source: data.feed?.title || (feed.lang === 'DE' ? 'Google News' : 'Google News'),
+      time: timeAgo(item.pubDate),
+      tag: feed.tag,
+      lang: feed.lang,
+      pubDate: new Date(item.pubDate || 0)
+    })).filter(a => a.title && a.url);
   } catch(e) { return []; }
 }
 
 function dedupe(articles) {
   const seen = new Set();
   return articles.filter(a => {
-    const key = a.title.slice(0, 60).toLowerCase();
+    const key = a.title.slice(0, 55).toLowerCase();
     if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
+    seen.add(key); return true;
   });
 }
 
-async function loadFeed(forceRefresh) {
+async function loadFeed(force) {
   const container = document.getElementById('feed-container');
   const btn = document.getElementById('refresh-feed-btn');
   const status = document.getElementById('load-status');
-  if (!forceRefresh && allArticles.length > 0) { renderFeed(); return; }
+  if (!force && allArticles.length > 0) { renderFeed(); return; }
 
   container.innerHTML = '<div class="feed-loading"><span class="loading">Artikel werden geladen...</span></div>';
   btn.innerHTML = '<span class="spinner"></span>';
@@ -205,9 +185,9 @@ async function loadFeed(forceRefresh) {
   const flat = results.flatMap(r => r.status === 'fulfilled' ? r.value : []);
   allArticles = dedupe(flat).sort((a, b) => b.pubDate - a.pubDate);
 
-  const deCount = allArticles.filter(a => a.lang === 'DE').length;
-  const enCount = allArticles.filter(a => a.lang === 'EN').length;
-  status.textContent = allArticles.length > 0 ? `${allArticles.length} Artikel · ${deCount} DE · ${enCount} EN` : '';
+  const de = allArticles.filter(a => a.lang === 'DE').length;
+  const en = allArticles.filter(a => a.lang === 'EN').length;
+  status.textContent = allArticles.length > 0 ? `${allArticles.length} Artikel · ${de} DE · ${en} EN` : '';
 
   btn.innerHTML = '↻ aktualisieren';
   btn.disabled = false;
@@ -225,7 +205,7 @@ function renderFeed() {
   const container = document.getElementById('feed-container');
   const items = activeFilter === 'alle' ? allArticles : allArticles.filter(a => a.tag === activeFilter);
   if (items.length === 0) {
-    container.innerHTML = `<div class="feed-empty">Keine Artikel gefunden.<br><br><button class="icon-btn" style="margin:0 auto" onclick="loadFeed(true)">↻ erneut versuchen</button></div>`;
+    container.innerHTML = `<div class="feed-empty">Keine Artikel geladen.<br><br>Tippe auf ↻ aktualisieren<br>oder prüfe deine Internetverbindung.</div>`;
     return;
   }
   container.innerHTML = items.map(item => `
@@ -248,7 +228,6 @@ function renderFeed() {
 
 function openURL(url) { window.location.href = url; }
 
-// IMPULSE
 const IMPULSES = [
   { tag:'New Work', q:'Psychologische Sicherheit in Teams' },
   { tag:'Leadership', q:'Vertrauen als Grundlage von Führung' },
@@ -309,7 +288,6 @@ Regeln: 2 bis 4 Sätze, kein Bullet-Point, kein Gedankenstrich, als Beobachtung 
   btn.disabled = false;
 }
 
-// INIT
 document.getElementById('today-date').textContent = new Date().toLocaleDateString('de-DE', { weekday:'short', day:'numeric', month:'long' });
 loadImpulse();
 loadFeed(true);
