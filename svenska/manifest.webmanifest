@@ -1,0 +1,15 @@
+{
+  "name": "Svenska på Resa",
+  "short_name": "Svenska",
+  "description": "Schwedisch lernen, Station für Station",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf5e6",
+  "theme_color": "#fbf5e6",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

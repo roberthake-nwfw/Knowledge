@@ -1,0 +1,130 @@
+// Stationen: Wörter [schwedisch, deutsch, Tipp], Sätze [schwedisch, deutsch], Gespräch [Sprecher, schwedisch, deutsch]
+var LEVEL0 = [
+{id:"hej", title:"Hej och tack", de:"Grüßen und Danke sagen", tint:"mint",
+ intro:"Mit diesen Wörtern kommst du schon durch jeden Laden. Schweden sagen sehr oft tack, öfter als wir danke.",
+ words:[
+  ["hej","Hallo","Passt immer, auch im Laden und gegenüber Älteren."],
+  ["hej då","Tschüss","då klingt wie „doo“."],
+  ["god morgon","Guten Morgen","god klingt wie „gud“. Im Alltag hört man oft das verschliffene „gomorron“."],
+  ["god kväll","Guten Abend"],
+  ["tack","Danke"],
+  ["tack så mycket","Vielen Dank"],
+  ["varsågod","Bitte schön (beim Geben)","Sagt man, wenn man etwas reicht."],
+  ["ursäkta","Entschuldigung","Um jemanden anzusprechen."],
+  ["förlåt","Tut mir leid"],
+  ["ja","Ja"],
+  ["nej","Nein"],
+  ["ha det bra","Mach's gut"],
+  ["välkommen","Willkommen"]],
+ sents:[["Hej, god morgon!","Hallo, guten Morgen!"],["Tack så mycket!","Vielen Dank!"],["Ha det bra, hej då!","Mach's gut, tschüss!"]],
+ talk:[["A","Hej!","Hallo!"],["B","Hej hej!","Hallo!"],["A","Varsågod, här är kaffet.","Bitte schön, hier ist der Kaffee."],["B","Tack så mycket!","Vielen Dank!"],["A","Ha det bra!","Mach's gut!"],["B","Hej då!","Tschüss!"]]},
+
+{id:"jag", title:"Det är jag", de:"Sich vorstellen", tint:"rose",
+ intro:"Ein kleines Gespräch über dich selbst. Gute Nachricht: Verben ändern sich nicht nach der Person. Jag heter, du heter, vi heter.",
+ words:[
+  ["jag heter …","Ich heiße …"],
+  ["vad heter du?","Wie heißt du?"],
+  ["jag kommer från Tyskland","Ich komme aus Deutschland"],
+  ["var kommer du ifrån?","Woher kommst du?"],
+  ["jag bor i Berlin","Ich wohne in Berlin"],
+  ["trevligt att träffas","Schön, dich kennenzulernen"],
+  ["detsamma","Gleichfalls"],
+  ["hur mår du?","Wie geht es dir?","mår klingt wie „moor“."],
+  ["bra, tack","Gut, danke"],
+  ["och du?","Und du?"],
+  ["jag pratar lite svenska","Ich spreche ein bisschen Schwedisch"],
+  ["kan du prata långsamt?","Kannst du langsam sprechen?"],
+  ["jag förstår inte","Ich verstehe nicht"]],
+ sents:[["Jag heter Robert och jag bor i Berlin.","Ich heiße Robert und ich wohne in Berlin."],["Jag pratar lite svenska.","Ich spreche ein bisschen Schwedisch."],["Kan du prata långsamt?","Kannst du langsam sprechen?"]],
+ talk:[["A","Hej! Vad heter du?","Hallo! Wie heißt du?"],["B","Jag heter Robert. Och du?","Ich heiße Robert. Und du?"],["A","Jag heter Karin. Var kommer du ifrån?","Ich heiße Karin. Woher kommst du?"],["B","Jag kommer från Tyskland. Trevligt att träffas!","Ich komme aus Deutschland. Schön, dich kennenzulernen!"],["A","Detsamma! Du pratar bra svenska.","Gleichfalls! Du sprichst gut Schwedisch."],["B","Tack! Bara lite.","Danke! Nur ein bisschen."]]},
+
+{id:"siffror", title:"Siffror och pengar", de:"Zahlen und Preise", tint:"lilac",
+ intro:"Bezahlt wird fast überall mit Karte. Die Zahlen brauchst du trotzdem, für Preise, Uhrzeiten und Hausnummern.",
+ words:[
+  ["ett","eins"],["två","zwei","klingt wie „twoo“."],["tre","drei"],["fyra","vier"],["fem","fünf"],
+  ["sex","sechs"],["sju","sieben","sj ist ein gehauchtes „sch“."],["åtta","acht"],["nio","neun"],["tio","zehn"],
+  ["tjugo","zwanzig","tj klingt wie „ch“ in „ich“."],["trettio","dreißig","Gesprochen meist „tretti“."],["femtio","fünfzig","Gesprochen meist „femti“."],["hundra","hundert"],
+  ["kronor","Kronen"],["hur mycket kostar det?","Wie viel kostet das?"]],
+ sents:[["Hur mycket kostar det?","Wie viel kostet das?"],["Det kostar femtio kronor.","Das kostet fünfzig Kronen."],["Två glassar, tack.","Zwei Eis, bitte."]],
+ talk:[["B","Hej! Hur mycket kostar glassen?","Hallo! Wie viel kostet das Eis?"],["A","Den kostar trettio kronor.","Es kostet dreißig Kronen."],["B","Två glassar, tack.","Zwei Eis, bitte."],["A","Det blir sextio kronor.","Das macht sechzig Kronen."],["B","Kan jag betala med kort?","Kann ich mit Karte zahlen?"],["A","Ja, självklart.","Ja, natürlich."]]},
+
+{id:"fika", title:"Fika", de:"Café und Restaurant", tint:"sun",
+ intro:"Fika ist mehr als Kaffee: eine Pause mit etwas Süßem, gern mit anderen. Kan jag få … ist der freundlichste Weg, etwas zu bestellen.",
+ words:[
+  ["kaffe","Kaffee"],["te","Tee"],["vatten","Wasser"],["kanelbulle","Zimtschnecke"],
+  ["smörgås","belegtes Brot"],["fika","Kaffeepause mit Gebäck"],
+  ["kan jag få …?","Kann ich … bekommen?"],["jag skulle vilja ha …","Ich hätte gern …"],
+  ["ett bord för fyra","Ein Tisch für vier"],["menyn","die Speisekarte"],
+  ["notan, tack","Die Rechnung, bitte"],["det var gott!","Das war lecker!"],["jag är vegetarian","Ich bin Vegetarier"]],
+ sents:[["Kan jag få en kaffe och en kanelbulle?","Kann ich einen Kaffee und eine Zimtschnecke bekommen?"],["Vi skulle vilja ha ett bord för fyra.","Wir hätten gern einen Tisch für vier."],["Det var jättegott!","Das war richtig lecker!"]],
+ talk:[["A","Hej! Vad får det vara?","Hallo! Was darf es sein?"],["B","Hej! Kan jag få en kaffe och en kanelbulle?","Hallo! Kann ich einen Kaffee und eine Zimtschnecke bekommen?"],["A","Absolut. Något mer?","Gern. Noch etwas?"],["B","Nej tack, det är bra så.","Nein danke, das passt so."],["A","Det blir femtiofem kronor.","Das macht fünfundfünfzig Kronen."],["B","Varsågod. Tack!","Bitte schön. Danke!"]]},
+
+{id:"handla", title:"Handla", de:"Einkaufen", tint:"mint",
+ intro:"Im Supermarkt hilft dir vor allem eine Frage: Var finns …? Wo gibt es …?",
+ words:[
+  ["affären","der Laden"],["bröd","Brot"],["ost","Käse"],["mjölk","Milch"],["ägg","Eier"],
+  ["frukt","Obst"],["grönsaker","Gemüse"],["en påse","eine Tüte"],["kvitto","Quittung"],
+  ["kort","Karte"],["var finns …?","Wo gibt es …?"],["öppet","geöffnet"],["stängt","geschlossen"]],
+ sents:[["Var finns mjölken?","Wo gibt es die Milch?"],["Jag vill betala med kort.","Ich möchte mit Karte zahlen."],["Behöver du en påse?","Brauchst du eine Tüte?"]],
+ talk:[["A","Hej! Behöver du en påse?","Hallo! Brauchst du eine Tüte?"],["B","Ja, en påse, tack.","Ja, eine Tüte, bitte."],["A","Det blir hundratjugo kronor.","Das macht hundertzwanzig Kronen."],["B","Kan jag betala med kort?","Kann ich mit Karte zahlen?"],["A","Ja, absolut. Vill du ha kvittot?","Ja, klar. Möchtest du die Quittung?"],["B","Nej tack. Hej då!","Nein danke. Tschüss!"]]},
+
+{id:"vagen", title:"Vägen", de:"Unterwegs und Wege", tint:"rose",
+ intro:"Nach dem Weg fragen und die Antwort verstehen. Achte beim Hören auf vänster, höger und rakt fram.",
+ words:[
+  ["var ligger …?","Wo liegt …?"],["till vänster","nach links"],["till höger","nach rechts"],["rakt fram","geradeaus"],
+  ["nära","nah"],["långt","weit"],["här","hier"],["där","dort"],["toaletten","die Toilette"],
+  ["bensinstationen","die Tankstelle"],["parkering","Parkplatz"],["färjan","die Fähre","Das ä vor r klingt offen, fast wie in „Ära“."],
+  ["hur långt är det till …?","Wie weit ist es bis …?"]],
+ sents:[["Var ligger toaletten?","Wo ist die Toilette?"],["Det är rakt fram och sedan till vänster.","Es ist geradeaus und dann links."],["Hur långt är det till Göteborg?","Wie weit ist es bis Göteborg?"]],
+ talk:[["B","Ursäkta, var ligger bensinstationen?","Entschuldigung, wo ist die Tankstelle?"],["A","Kör rakt fram och sedan till höger.","Fahr geradeaus und dann rechts."],["B","Är det långt?","Ist es weit?"],["A","Nej, det är nära. Ungefär två kilometer.","Nein, es ist nah. Ungefähr zwei Kilometer."],["B","Tack så mycket!","Vielen Dank!"],["A","Ingen orsak!","Keine Ursache!"]]},
+
+{id:"natur", title:"Ute i naturen", de:"Camping und Natur", tint:"lilac",
+ intro:"Mit dem Wohnmobil unterwegs: Platz, Strom, Dusche. Und das Jedermannsrecht, das dir in der Natur viel erlaubt, solange du achtsam bist.",
+ words:[
+  ["campingplatsen","der Campingplatz"],["husbil","Wohnmobil"],["en plats för en natt","ein Platz für eine Nacht"],
+  ["el","Strom"],["duschen","die Dusche"],["sjön","der See","sj ist ein gehauchtes „sch“."],["skogen","der Wald"],
+  ["bada","baden"],["myggor","Mücken"],["vandra","wandern"],["vacker","schön"],
+  ["allemansrätten","das Jedermannsrecht"],["vuxna och barn","Erwachsene und Kinder"]],
+ sents:[["Har ni en plats för två nätter?","Habt ihr einen Platz für zwei Nächte?"],["Finns det el?","Gibt es Strom?"],["Vi vill bada i sjön.","Wir wollen im See baden."]],
+ talk:[["B","Hej! Har ni en plats för husbilen?","Hallo! Habt ihr einen Platz für das Wohnmobil?"],["A","Ja. Hur många nätter?","Ja. Wie viele Nächte?"],["B","Två nätter. Vi är två vuxna och två barn.","Zwei Nächte. Wir sind zwei Erwachsene und zwei Kinder."],["A","Okej. Vill ni ha el?","Okay. Möchtet ihr Strom?"],["B","Ja tack. Var är duschen?","Ja, bitte. Wo ist die Dusche?"],["A","Där borta, bredvid receptionen.","Dort drüben, neben der Rezeption."]]},
+
+{id:"familj", title:"Familjen", de:"Familie und Kinder", tint:"sun",
+ intro:"Mit Kindern kommst du schnell ins Gespräch. Sambo heißt Lebenspartner, mit dem man zusammenwohnt. Ein sehr schwedisches Wort.",
+ words:[
+  ["familjen","die Familie"],["barn","Kind, Kinder"],["dotter","Tochter"],["son","Sohn"],
+  ["min sambo","mein Lebenspartner, meine Lebenspartnerin"],["hur gammal är du?","Wie alt bist du?"],["jag är nio år","Ich bin neun Jahre alt"],
+  ["lekplatsen","der Spielplatz"],["glass","Eis"],["leka","spielen"],["trött","müde"],["hungrig","hungrig"],
+  ["vi är på semester","Wir sind im Urlaub"]],
+ sents:[["Vi är på semester i Sverige.","Wir sind im Urlaub in Schweden."],["Barnen vill ha glass.","Die Kinder wollen Eis."],["Var finns en lekplats?","Wo gibt es einen Spielplatz?"]],
+ talk:[["A","Är det dina barn?","Sind das deine Kinder?"],["B","Ja, min dotter och min son.","Ja, meine Tochter und mein Sohn."],["A","Vad söta! Hur gamla är de?","Wie süß! Wie alt sind sie?"],["B","Hon är åtta och han är fem.","Sie ist acht und er ist fünf."],["A","Är ni på semester?","Seid ihr im Urlaub?"],["B","Ja, i tre veckor. Det är så härligt här.","Ja, drei Wochen. Es ist so schön hier."]]},
+
+{id:"vader", title:"Väder och småprat", de:"Wetter und Smalltalk", tint:"mint",
+ intro:"Über das Wetter reden geht immer. Dazu zwei Wörter, die viel über Schweden erzählen: lagom und mysigt.",
+ words:[
+  ["vädret","das Wetter"],["soligt","sonnig"],["det regnar","es regnet"],["det är varmt","es ist warm"],["det är kallt","es ist kalt"],
+  ["vad fint väder!","Was für schönes Wetter!"],["härligt","herrlich"],["trevligt","nett"],
+  ["lagom","genau richtig, nicht zu viel und nicht zu wenig"],["mysigt","gemütlich"],["idag","heute"],["imorgon","morgen"],
+  ["jag älskar Sverige","Ich liebe Schweden"]],
+ sents:[["Vad fint väder idag!","Was für schönes Wetter heute!"],["Imorgon regnar det.","Morgen regnet es."],["Det är så mysigt här.","Es ist so gemütlich hier."]],
+ talk:[["A","Vad fint väder idag!","Was für schönes Wetter heute!"],["B","Ja, härligt! Är det alltid så här?","Ja, herrlich! Ist es immer so?"],["A","Nej, inte alltid. Imorgon regnar det.","Nein, nicht immer. Morgen regnet es."],["B","Synd! Men det är mysigt här ändå.","Schade! Aber es ist trotzdem gemütlich hier."],["A","Ja, men i helgen blir det sol igen.","Ja, aber am Wochenende gibt es wieder Sonne."]]},
+
+{id:"hjalp", title:"Hjälp!", de:"Hilfe und kleine Notfälle", tint:"rose",
+ intro:"Hoffentlich brauchst du das nie. Notruf in Schweden ist 112. In der Apotheke helfen sie freundlich und oft auch auf Englisch.",
+ words:[
+  ["hjälp!","Hilfe!","hj klingt wie j: „jelp“."],["jag behöver hjälp","Ich brauche Hilfe"],["apoteket","die Apotheke"],
+  ["läkare","Arzt, Ärztin"],["sjukhuset","das Krankenhaus"],["jag är sjuk","Ich bin krank"],
+  ["jag har ont i huvudet","Ich habe Kopfschmerzen"],["ont i magen","Bauchschmerzen"],["ring 112","Ruf 112 an"],
+  ["pratar du engelska?","Sprichst du Englisch?"],["kan du skriva ner det?","Kannst du das aufschreiben?"],["jag har tappat …","Ich habe … verloren"]],
+ sents:[["Jag behöver hjälp.","Ich brauche Hilfe."],["Var ligger närmaste apotek?","Wo ist die nächste Apotheke?"],["Min son har ont i magen.","Mein Sohn hat Bauchschmerzen."]],
+ talk:[["B","Hej, jag behöver något mot huvudvärk.","Hallo, ich brauche etwas gegen Kopfschmerzen."],["A","Okej. Har du feber?","Okay. Hast du Fieber?"],["B","Nej, bara ont i huvudet.","Nein, nur Kopfschmerzen."],["A","Då passar de här. Läs på förpackningen.","Dann passen diese hier. Lies auf der Packung nach."],["B","Tack för hjälpen!","Danke für die Hilfe!"]]},
+
+{id:"bo", title:"Bo i Sverige", de:"Wohnen und Alltag", tint:"lilac",
+ intro:"Für den Gedanken, vielleicht einmal hier zu leben: Wohnung, Arbeit, Nachbarn. Und das personnummer, das in Schweden fast alles öffnet.",
+ words:[
+  ["lägenhet","Wohnung"],["hus","Haus"],["hyra","Miete"],["jobb","Arbeit, Job"],
+  ["jag jobbar som …","Ich arbeite als …"],["vad jobbar du med?","Was arbeitest du?"],["granne","Nachbar, Nachbarin"],
+  ["kollega","Kollege, Kollegin"],["skolan","die Schule"],["förskolan","die Kita"],
+  ["personnummer","persönliche Kennnummer"],["kommunen","die Gemeinde"],["flytta","umziehen"]],
+ sents:[["Jag jobbar som coach.","Ich arbeite als Coach."],["Vi funderar på att flytta till Sverige.","Wir überlegen, nach Schweden zu ziehen."],["Hur mycket är hyran?","Wie hoch ist die Miete?"]],
+ talk:[["A","Bor du här?","Wohnst du hier?"],["B","Inte än. Vi funderar på att flytta hit.","Noch nicht. Wir überlegen, hierher zu ziehen."],["A","Vad roligt! Vad jobbar du med?","Wie schön! Was arbeitest du?"],["B","Jag jobbar som coach.","Ich arbeite als Coach."],["A","Spännande! Då blir vi kanske grannar.","Spannend! Dann werden wir vielleicht Nachbarn."],["B","Det hoppas jag!","Das hoffe ich!"]]}
+];
